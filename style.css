@@ -1,0 +1,50 @@
+header {
+    background-color: #B0B0B0;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+header p {
+    font-size: 1.2rem;
+}
+
+section {
+    padding: 40px;
+    max-width: 800px;
+    margin: auto;
+}
+#about {
+    background-color: #F7F7F7;
+    border-radius: 10px;
+    padding: 30px;
+    
+}
+#skills {
+    background-color: #E4E4E4;
+    
+    
+}
+#projects {
+    background-color: #D3D3D3;
+    
+}
+#contact {
+    background-color: #F0F0F0;
+    border-radius: 10px;
+    padding: 30px;
+    
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #b0b0b0;
+    color: white;
+    margin-top: 40px;
+}
+
+
+    
